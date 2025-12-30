@@ -1,0 +1,29 @@
+{
+	"info": {
+		"_postman_id": "f0045d08-2b76-4b7f-a1c1-de80e13ef2e7",
+		"name": "CICDPIPELINE",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46235524"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8043/status",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8043",
+					"path": [
+						"status"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
